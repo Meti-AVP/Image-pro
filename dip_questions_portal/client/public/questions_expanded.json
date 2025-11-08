@@ -1,0 +1,1355 @@
+{
+  "lectures": [
+    {
+      "id": 1,
+      "title": "Introduction to Digital Image Processing",
+      "description": "Fundamentals of image processing, image acquisition, and digital representation",
+      "totalQuestions": 145,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "What is the most accurate description of an image in digital image processing?",
+          "options": [
+            "A set of random numbers",
+            "A single picture representing something, such as people, animals, or an outdoor scene",
+            "A mathematical function with one dimension",
+            "A digital audio signal"
+          ],
+          "correctAnswer": 1,
+          "explanation": "An image is a single picture which represents something. It may be a picture of people, animals, outdoor scenes, or medical imaging results."
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "Which field refers to processing digital images by means of a digital computer?",
+          "options": [
+            "Analog signal processing",
+            "Digital Image Processing",
+            "Computer Vision only",
+            "Pattern Recognition only"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Digital Image Processing is the field that refers to processing digital images by means of a digital computer."
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "What is one primary objective of digital image processing?",
+          "options": [
+            "Reducing file sizes only",
+            "Improving pictorial information for human interpretation",
+            "Converting images to audio",
+            "Accelerating printing speed"
+          ],
+          "correctAnswer": 1,
+          "explanation": "One objective is to improve its pictorial information for human interpretation."
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "Another objective of digital image processing is to render images suitable for:",
+          "options": [
+            "Storage on old magnetic media",
+            "Display on monochrome screens only",
+            "Autonomous machine perception",
+            "Simple statistical analysis only"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Another objective is to render it more suitable for autonomous machine perception."
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Which of the following is a valid example of image processing?",
+          "options": [
+            "Enhancing the edges of an image",
+            "Removing noise from an image",
+            "Removing motion blur from an image",
+            "All of the above"
+          ],
+          "correctAnswer": 3,
+          "explanation": "All three are examples of image processing operations."
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "How does a digital camera capture images?",
+          "options": [
+            "Using traditional chemical film",
+            "Using an array of photosites whose voltage output is proportional to light intensity",
+            "Using a moving mirror to focus light",
+            "Recording accompanying audio signals"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A digital camera has an array of photosites (silicon electronic devices) whose voltage output is proportional to the intensity of light falling on them."
+        },
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Which imaging method captures images row-by-row by moving a single row of photosites?",
+          "options": [
+            "Digital Camera with CCD array",
+            "Flat-bed Scanner",
+            "Magnetic Resonance Imaging",
+            "X-ray Imaging system"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A flat-bed scanner works on a principle similar to the CCD camera but captures row-by-row as it moves."
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "In the mathematical definition of an image as a 2D function f(x,y), what do x and y represent?",
+          "options": [
+            "Intensity values",
+            "Spatial (plane) coordinates",
+            "Spatial frequencies",
+            "Color values"
+          ],
+          "correctAnswer": 1,
+          "explanation": "x and y are spatial (plane) coordinates in the image function."
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "What is the amplitude of the function f(x,y) at any pair of coordinates (x,y) called?",
+          "options": [
+            "Frequency component",
+            "Intensity or gray level (brightness)",
+            "Phase angle",
+            "Wavelength"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The amplitude of f at any pair of coordinates (x,y) is called the intensity or gray level of the image."
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "When is an image formally called a 'digital image'?",
+          "options": [
+            "When x and y values are continuous",
+            "When x, y, and amplitude values of f are all finite, discrete quantities",
+            "When the image is colored only",
+            "When captured with a high-resolution camera"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A digital image exists when x, y, and the amplitude values of f are all finite, discrete quantities."
+        },
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "What is the process of digitizing a continuous image function called?",
+          "options": [
+            "Quantization",
+            "Sampling",
+            "Transformation",
+            "Filtering"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Sampling refers to the process of digitizing a continuous image function."
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "What is the most widely used term for the elements of a digital image?",
+          "options": [
+            "Pel",
+            "Pixel",
+            "Voxel",
+            "Texel"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pixel is the term most widely used to denote the elements of a digital image."
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "What phenomenon results from undersampling and appears as jagged edges in an image?",
+          "options": [
+            "Quantization error",
+            "Blurring artifact",
+            "Aliasing",
+            "Noise"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Aliasing is the phenomenon that appears as jagged edges in an undersampled image."
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "Which field is an application of digital image processing?",
+          "options": [
+            "Medical X-ray image enhancement",
+            "Industrial computer-based product inspection",
+            "Law enforcement fingerprint processing",
+            "All of the above"
+          ],
+          "correctAnswer": 3,
+          "explanation": "All three are applications of digital image processing."
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "What energy source is used to capture many digital images and is safe, cheap, and easily detected?",
+          "options": [
+            "Infrared radiation",
+            "X-rays",
+            "Visible light",
+            "Ultrasound waves"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Many digital images are captured using visible light as the energy source."
+        },
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "Why are humans considered predominantly visual creatures?",
+          "options": [
+            "We have more eyes than other animals",
+            "We rely heavily on our vision to make sense of the world around us",
+            "We can see in complete darkness",
+            "We have the largest eyes in nature"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Human beings are predominantly visual creatures: we rely heavily on our vision to make sense of the world around us."
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "What precise visual skills have humans evolved?",
+          "options": [
+            "Identifying faces instantly and differentiating colors",
+            "Seeing in the ultraviolet spectrum",
+            "Processing sound information visually",
+            "Detecting magnetic fields"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Humans have evolved very precise visual skills: we can identify a face in an instant; we can differentiate colours."
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "question": "What can an image represent according to the lecture?",
+          "options": [
+            "Only photographs of people",
+            "People, animals, outdoor scenes, microphotographs, or medical imaging results",
+            "Only digital data files",
+            "Only artistic renderings"
+          ],
+          "correctAnswer": 1,
+          "explanation": "An image may be a picture of people, animals, outdoor scene, microphotograph of an electronic component, or result of medical imaging."
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "What does the Nyquist criterion state about sampling?",
+          "options": [
+            "Sampling frequency should equal the maximum frequency",
+            "Sampling frequency should be at least twice the maximum frequency",
+            "Sampling frequency should be half the maximum frequency",
+            "There is no relationship between sampling and frequency"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Nyquist criterion requires that the sampling frequency is at least twice the maximum frequency in the function."
+        },
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "What does the notation f(x,y) represent in image processing?",
+          "options": [
+            "f is a frequency component",
+            "f is a function of spatial coordinates x and y",
+            "f is a filter function",
+            "f is a Fourier transform"
+          ],
+          "correctAnswer": 1,
+          "explanation": "An image is defined as a 2D function f(x,y) where x and y are spatial coordinates."
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "What are photosites in a digital camera?",
+          "options": [
+            "Light-sensitive mirrors",
+            "Silicon electronic devices whose voltage output is proportional to light intensity",
+            "Chemical compounds that store images",
+            "Mechanical shutters"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Photosites are silicon electronic devices whose voltage output is proportional to the intensity of light falling on them."
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "How does a flat-bed scanner differ from a digital camera in image capture?",
+          "options": [
+            "It uses film instead of digital sensors",
+            "It captures the entire image at once on a large array",
+            "It moves a single row of photosites across the image row-by-row",
+            "It cannot capture color images"
+          ],
+          "correctAnswer": 2,
+          "explanation": "A flat-bed scanner works by moving a single row of photosites across the image, capturing it row-by-row as it moves."
+        },
+        {
+          "id": 23,
+          "type": "mcq",
+          "question": "What is the definition of gray level in an image?",
+          "options": [
+            "The color of the image",
+            "The amplitude of f(x,y) at a pair of coordinates",
+            "The frequency of the image",
+            "The size of the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The amplitude of f at any pair of coordinates is called the intensity or gray level."
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "What characterizes a 'digital image'?",
+          "options": [
+            "It has infinite pixels",
+            "It is composed of a finite number of elements with particular locations and values",
+            "It cannot be edited",
+            "It is permanent and unchangeable"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A digital image is composed of a finite number of elements, each with a particular location and value."
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "What are picture elements also called?",
+          "options": [
+            "Photons",
+            "Pixels, pels, or image elements",
+            "Wavelengths",
+            "Frequencies"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Picture elements are referred to as picture elements, image elements, pels, and pixels."
+        },
+        {
+          "id": 26,
+          "type": "mcq",
+          "question": "What causes aliasing in an undersampled image?",
+          "options": [
+            "Too much light exposure",
+            "Sampling frequency being less than twice the maximum frequency",
+            "High quality sensors",
+            "Proper image compression"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Aliasing results from undersampling when the Nyquist criterion is not satisfied."
+        },
+        {
+          "id": 27,
+          "type": "mcq",
+          "question": "Which application involves fingerprint analysis?",
+          "options": [
+            "Medical imaging",
+            "Law enforcement",
+            "Agricultural monitoring",
+            "Military defense"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Law enforcement uses digital image processing for fingerprint processing and surveillance camera processing."
+        },
+        {
+          "id": 28,
+          "type": "mcq",
+          "question": "What is an example of a defense application of image processing?",
+          "options": [
+            "Crop yield estimation",
+            "Disease diagnosis",
+            "Recognizing an enemy tank in foliage or guiding a missile in flight",
+            "Fingerprint identification"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Defense applications include recognizing an enemy tank in foliage and guiding missiles in flight."
+        },
+        {
+          "id": 29,
+          "type": "mcq",
+          "question": "In which field is electron microscope image enhancement used?",
+          "options": [
+            "Agriculture",
+            "Defense",
+            "Science",
+            "Entertainment"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Science uses image processing for enhancing electron microscope images for readability."
+        },
+        {
+          "id": 30,
+          "type": "mcq",
+          "question": "What is the primary advantage of visible light as an energy source for image capture?",
+          "options": [
+            "It is expensive and hard to detect",
+            "It is safe, cheap, and easily detected",
+            "It requires special equipment",
+            "It can only capture black and white images"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Visible light has the advantage of being safe, cheap, easily detected and readily processed with suitable hardware."
+        },
+        {
+          "id": 31,
+          "type": "mcq",
+          "question": "What is the significance of the Nyquist criterion in image processing?",
+          "options": [
+            "It determines image file size",
+            "It ensures sufficient sampling to avoid aliasing",
+            "It controls image brightness",
+            "It defines color space"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Nyquist criterion ensures the sampling frequency is adequate to represent the image without aliasing."
+        },
+        {
+          "id": 32,
+          "type": "mcq",
+          "question": "How does an aliased image appear visually?",
+          "options": [
+            "Smooth edges",
+            "Blurred appearance",
+            "Jagged edges",
+            "Increased brightness"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The jagged edges in the undersampled image are examples of aliasing."
+        },
+        {
+          "id": 33,
+          "type": "mcq",
+          "question": "How many main objectives of digital image processing are mentioned in the lecture?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Two main objectives are mentioned: improving pictorial information and rendering for autonomous perception."
+        },
+        {
+          "id": 34,
+          "type": "mcq",
+          "question": "What is the relationship between pixel and picture element?",
+          "options": [
+            "They are completely different",
+            "Pixel is the most widely used term for picture elements",
+            "Picture elements are more advanced than pixels",
+            "They cannot be used interchangeably"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pixel is the most widely used term for picture elements."
+        },
+        {
+          "id": 35,
+          "type": "mcq",
+          "question": "What does medical image enhancement help with?",
+          "options": [
+            "Making images more artistic",
+            "Improving visibility of diagnostic features",
+            "Reducing file size",
+            "Changing patient information"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Medical image enhancement improves visibility of diagnostic features for better clinical decision-making."
+        },
+        {
+          "id": 36,
+          "type": "mcq",
+          "question": "What is the continuous version of a digital image?",
+          "options": [
+            "A photograph",
+            "A function f(x,y) with continuous x, y, and amplitude values",
+            "A video",
+            "A drawing"
+          ],
+          "correctAnswer": 1,
+          "explanation": "An image is defined as a continuous 2D function f(x,y) before digitization."
+        },
+        {
+          "id": 37,
+          "type": "mcq",
+          "question": "What happens when you sample below the Nyquist rate?",
+          "options": [
+            "Image quality improves",
+            "Aliasing occurs with jagged edges",
+            "The image becomes clearer",
+            "No effect on the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Undersampling (below Nyquist rate) results in aliasing with jagged edges."
+        },
+        {
+          "id": 38,
+          "type": "mcq",
+          "question": "What characterizes a digital image in terms of elements?",
+          "options": [
+            "It has infinite pixels",
+            "It is composed of a finite number of elements",
+            "It cannot be edited",
+            "It always requires visible light"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A digital image is composed of a finite number of elements."
+        },
+        {
+          "id": 39,
+          "type": "mcq",
+          "question": "What is the purpose of image processing in industrial applications?",
+          "options": [
+            "Artistic enhancement only",
+            "Computer-based product inspection",
+            "Entertainment purposes",
+            "Reducing manufacturing costs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Industrial applications use digital image processing for computer-based product inspection."
+        },
+        {
+          "id": 40,
+          "type": "mcq",
+          "question": "How are aerial and satellite images used according to the lecture?",
+          "options": [
+            "Only for military purposes",
+            "For agriculture, weather monitoring, and military applications",
+            "For entertainment only",
+            "They are not used in practice"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Aerial and satellite image enhancement is used in agriculture, weather and military applications."
+        },
+        {
+          "id": 41,
+          "type": "mcq",
+          "question": "What is the fundamental difference between sampling and quantization?",
+          "options": [
+            "Sampling deals with spatial discretization, quantization deals with amplitude discretization",
+            "They are the same process",
+            "Sampling is for color images, quantization for grayscale",
+            "Quantization is older than sampling"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sampling digitizes spatial coordinates while quantization discretizes amplitude values."
+        },
+        {
+          "id": 42,
+          "type": "mcq",
+          "question": "What does 'continuous' mean in the context of image functions?",
+          "options": [
+            "The image never changes",
+            "x, y, and f(x,y) can take any real value within a range",
+            "The image is always moving",
+            "The image is stored in memory"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A continuous image function means x, y, and amplitude can take any real value."
+        },
+        {
+          "id": 43,
+          "type": "mcq",
+          "question": "Why use photosites instead of film in digital cameras?",
+          "options": [
+            "Film is heavier",
+            "Photosites provide electronic output proportional to light intensity",
+            "Film is more expensive",
+            "Photosites are older technology"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Photosites provide electronic output proportional to light intensity, enabling digital capture."
+        },
+        {
+          "id": 44,
+          "type": "mcq",
+          "question": "What can affect scanner image quality?",
+          "options": [
+            "It always produces better quality",
+            "Uneven scanner motion can introduce artifacts",
+            "It has no effect on quality",
+            "It only works for black and white images"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Row-by-row scanning can introduce artifacts if the scanning mechanism is not perfectly uniform."
+        },
+        {
+          "id": 45,
+          "type": "mcq",
+          "question": "What does 'intensity' refer to in image processing?",
+          "options": [
+            "The color of a pixel",
+            "The brightness or amplitude value at a pixel location",
+            "The size of the image",
+            "The speed of processing"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Intensity refers to the amplitude of f(x,y), representing brightness at each pixel."
+        },
+        {
+          "id": 46,
+          "type": "mcq",
+          "question": "What is the relationship between sampling and aliasing?",
+          "options": [
+            "Aliasing always occurs with sampling",
+            "Aliasing occurs when sampling frequency is too low",
+            "Aliasing is prevented by high sampling frequency",
+            "Aliasing and sampling are unrelated"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Aliasing results from insufficient sampling frequency relative to the Nyquist criterion."
+        },
+        {
+          "id": 47,
+          "type": "mcq",
+          "question": "What is the range of gray levels in an 8-bit image?",
+          "options": [
+            "0-1",
+            "0-127",
+            "0-255",
+            "0-512"
+          ],
+          "correctAnswer": 2,
+          "explanation": "An 8-bit image has gray levels ranging from 0 to 255."
+        },
+        {
+          "id": 48,
+          "type": "mcq",
+          "question": "What does undersampling cause in an image?",
+          "options": [
+            "Better image quality",
+            "Aliasing artifacts with jagged edges",
+            "Increased brightness",
+            "Reduced file size"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Undersampling causes aliasing artifacts."
+        },
+        {
+          "id": 49,
+          "type": "mcq",
+          "question": "What is the purpose of edge enhancement in image processing?",
+          "options": [
+            "To blur the image",
+            "To make edges sharper and more visible",
+            "To reduce file size",
+            "To change image colors"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Edge enhancement makes edges sharper and more visible."
+        },
+        {
+          "id": 50,
+          "type": "mcq",
+          "question": "What is noise in an image?",
+          "options": [
+            "Unwanted patterns",
+            "Random errors in the image",
+            "Systematic distortions",
+            "Color variations"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Noise is random errors in the image."
+        },
+        {
+          "id": 51,
+          "type": "truefalse",
+          "question": "Human beings rely heavily on vision to make sense of the world around them.",
+          "correctAnswer": true,
+          "explanation": "Humans are predominantly visual creatures and depend on vision."
+        },
+        {
+          "id": 52,
+          "type": "truefalse",
+          "question": "Digital image processing cannot remove motion blur from an image.",
+          "correctAnswer": false,
+          "explanation": "Removing motion blur is a valid image processing operation."
+        },
+        {
+          "id": 53,
+          "type": "truefalse",
+          "question": "The Nyquist criterion must be considered when sampling an image.",
+          "correctAnswer": true,
+          "explanation": "Sampling requires that the sampling frequency is at least twice the maximum frequency."
+        },
+        {
+          "id": 54,
+          "type": "truefalse",
+          "question": "A digital image is composed of an infinite number of elements.",
+          "correctAnswer": false,
+          "explanation": "A digital image is composed of a finite number of elements (pixels)."
+        },
+        {
+          "id": 55,
+          "type": "truefalse",
+          "question": "The amplitude of f(x,y) is called the gray level of the image.",
+          "correctAnswer": true,
+          "explanation": "The amplitude is also referred to as intensity or gray level."
+        },
+        {
+          "id": 56,
+          "type": "truefalse",
+          "question": "A flat-bed scanner captures the entire image at once on a large array.",
+          "correctAnswer": false,
+          "explanation": "A flat-bed scanner captures the image row-by-row."
+        },
+        {
+          "id": 57,
+          "type": "truefalse",
+          "question": "In a digital image, the coordinates x and y are continuous values.",
+          "correctAnswer": false,
+          "explanation": "In a digital image, x, y, and amplitude are all finite, discrete quantities."
+        },
+        {
+          "id": 58,
+          "type": "truefalse",
+          "question": "Digital image processing can be used in defense applications like recognizing enemy tanks.",
+          "correctAnswer": true,
+          "explanation": "Defense applications include recognizing an enemy tank in foliage."
+        },
+        {
+          "id": 59,
+          "type": "truefalse",
+          "question": "Image processing can involve removing detail from an image for measurement purposes.",
+          "correctAnswer": true,
+          "explanation": "Removing detail is a form of image processing used for measurement."
+        },
+        {
+          "id": 60,
+          "type": "truefalse",
+          "question": "Pixel is the least commonly used term for image elements.",
+          "correctAnswer": false,
+          "explanation": "Pixel is the most widely used term."
+        },
+        {
+          "id": 61,
+          "type": "truefalse",
+          "question": "Aliasing occurs with proper sampling at or above the Nyquist rate.",
+          "correctAnswer": false,
+          "explanation": "Aliasing results from undersampling when the Nyquist criterion is not satisfied."
+        },
+        {
+          "id": 62,
+          "type": "truefalse",
+          "question": "Photosites are mechanical shutters in a camera.",
+          "correctAnswer": false,
+          "explanation": "Photosites are silicon electronic devices whose voltage output is proportional to light intensity."
+        },
+        {
+          "id": 63,
+          "type": "truefalse",
+          "question": "Visible light is expensive and difficult to detect.",
+          "correctAnswer": false,
+          "explanation": "Visible light is cheap and easy to detect."
+        },
+        {
+          "id": 64,
+          "type": "truefalse",
+          "question": "An image is a 3D function in the spatial domain.",
+          "correctAnswer": false,
+          "explanation": "An image is a 2D function f(x,y)."
+        },
+        {
+          "id": 65,
+          "type": "truefalse",
+          "question": "Sampling and quantization are the same process in image digitization.",
+          "correctAnswer": false,
+          "explanation": "They are different processes - sampling is spatial, quantization is amplitude."
+        },
+        {
+          "id": 66,
+          "type": "truefalse",
+          "question": "Higher spatial resolution means smaller pixel size.",
+          "correctAnswer": true,
+          "explanation": "Smaller pixels provide higher spatial resolution."
+        },
+        {
+          "id": 67,
+          "type": "truefalse",
+          "question": "Digital and analog image processing are identical in their approach.",
+          "correctAnswer": false,
+          "explanation": "Digital processing uses computers and discrete values, unlike analog processing."
+        },
+        {
+          "id": 68,
+          "type": "truefalse",
+          "question": "Medical imaging uses digital image processing for enhancement.",
+          "correctAnswer": true,
+          "explanation": "Medical field uses image processing for X-ray and other biomedical image enhancement."
+        },
+        {
+          "id": 69,
+          "type": "truefalse",
+          "question": "The Nyquist criterion ensures that file size is minimized.",
+          "correctAnswer": false,
+          "explanation": "The Nyquist criterion ensures adequate sampling to avoid aliasing."
+        },
+        {
+          "id": 70,
+          "type": "truefalse",
+          "question": "Jagged edges in an image result from proper sampling.",
+          "correctAnswer": false,
+          "explanation": "Jagged edges result from aliasing due to undersampling."
+        },
+        {
+          "id": 71,
+          "type": "truefalse",
+          "question": "'Finite' means the image has a limited, countable number of elements.",
+          "correctAnswer": true,
+          "explanation": "Finite means the image has a limited number of pixels and gray levels."
+        },
+        {
+          "id": 72,
+          "type": "truefalse",
+          "question": "An image can only represent photographs of people.",
+          "correctAnswer": false,
+          "explanation": "Images can represent various subjects including animals, scenes, and medical imaging."
+        },
+        {
+          "id": 73,
+          "type": "truefalse",
+          "question": "The sampling frequency should equal the maximum frequency according to Nyquist.",
+          "correctAnswer": false,
+          "explanation": "Sampling frequency should be at least twice the maximum frequency."
+        },
+        {
+          "id": 74,
+          "type": "truefalse",
+          "question": "Gray level is the color of a pixel.",
+          "correctAnswer": false,
+          "explanation": "Gray level is the amplitude or intensity value at a pixel location."
+        },
+        {
+          "id": 75,
+          "type": "truefalse",
+          "question": "'Pel' is another term for pixel or picture element.",
+          "correctAnswer": true,
+          "explanation": "Pel is a picture element, also called pixel or image element."
+        },
+        {
+          "id": 76,
+          "type": "truefalse",
+          "question": "'Discrete' means continuous and smooth.",
+          "correctAnswer": false,
+          "explanation": "Discrete means separate and distinct values, not continuous."
+        },
+        {
+          "id": 77,
+          "type": "truefalse",
+          "question": "An 8-bit image has 256 possible gray levels.",
+          "correctAnswer": true,
+          "explanation": "0 to 255 represents 256 different gray levels."
+        },
+        {
+          "id": 78,
+          "type": "truefalse",
+          "question": "Undersampling improves image quality.",
+          "correctAnswer": false,
+          "explanation": "Undersampling causes aliasing artifacts."
+        },
+        {
+          "id": 79,
+          "type": "truefalse",
+          "question": "Edge enhancement blurs the image.",
+          "correctAnswer": false,
+          "explanation": "Edge enhancement sharpens and makes edges more visible."
+        },
+        {
+          "id": 80,
+          "type": "truefalse",
+          "question": "Noise is random errors in the image.",
+          "correctAnswer": true,
+          "explanation": "Noise represents random errors or unwanted variations in pixel values."
+        },
+        {
+          "id": 81,
+          "type": "truefalse",
+          "question": "Motion blur is an intentional artistic effect.",
+          "correctAnswer": false,
+          "explanation": "Motion blur is unintended blurring caused by camera or object movement."
+        },
+        {
+          "id": 82,
+          "type": "truefalse",
+          "question": "Image detail refers to file size.",
+          "correctAnswer": false,
+          "explanation": "Image detail refers to fine features and textures in the image."
+        },
+        {
+          "id": 83,
+          "type": "truefalse",
+          "question": "Image measurement quantifies features in an image.",
+          "correctAnswer": true,
+          "explanation": "Image measurement involves quantifying features for analysis."
+        },
+        {
+          "id": 84,
+          "type": "truefalse",
+          "question": "Image counting determines the number of objects in an image.",
+          "correctAnswer": true,
+          "explanation": "Image counting involves determining the number of objects present."
+        },
+        {
+          "id": 85,
+          "type": "truefalse",
+          "question": "Edge detection removes edges from an image.",
+          "correctAnswer": false,
+          "explanation": "Edge detection identifies and locates edges in an image."
+        },
+        {
+          "id": 86,
+          "type": "truefalse",
+          "question": "Higher resolution always means better image quality.",
+          "correctAnswer": true,
+          "explanation": "Higher resolution generally provides better image quality."
+        },
+        {
+          "id": 87,
+          "type": "truefalse",
+          "question": "A digital image is a matrix of pixel values.",
+          "correctAnswer": true,
+          "explanation": "A digital image is represented as a matrix of pixel values."
+        },
+        {
+          "id": 88,
+          "type": "truefalse",
+          "question": "Image storage means displaying an image.",
+          "correctAnswer": false,
+          "explanation": "Image storage means saving image data in a file."
+        },
+        {
+          "id": 89,
+          "type": "truefalse",
+          "question": "Image transmission means sending data over a network.",
+          "correctAnswer": true,
+          "explanation": "Image transmission involves sending image data over a network or channel."
+        },
+        {
+          "id": 90,
+          "type": "truefalse",
+          "question": "Higher sampling rate provides higher spatial resolution.",
+          "correctAnswer": true,
+          "explanation": "Higher sampling rate results in higher spatial resolution."
+        },
+        {
+          "id": 91,
+          "type": "truefalse",
+          "question": "Image compression expands the image size.",
+          "correctAnswer": false,
+          "explanation": "Image compression reduces file size while preserving information."
+        },
+        {
+          "id": 92,
+          "type": "truefalse",
+          "question": "Image restoration creates new images from scratch.",
+          "correctAnswer": false,
+          "explanation": "Image restoration recovers degraded images to original quality."
+        },
+        {
+          "id": 93,
+          "type": "truefalse",
+          "question": "Image segmentation divides an image into regions or objects.",
+          "correctAnswer": true,
+          "explanation": "Image segmentation partitions an image into meaningful regions."
+        },
+        {
+          "id": 94,
+          "type": "truefalse",
+          "question": "Morphological processing changes image colors.",
+          "correctAnswer": false,
+          "explanation": "Morphological processing is based on shape and structure of objects."
+        },
+        {
+          "id": 95,
+          "type": "truefalse",
+          "question": "Color image processing handles images with color information.",
+          "correctAnswer": true,
+          "explanation": "Color image processing deals with RGB and other color models."
+        },
+        {
+          "id": 96,
+          "type": "truefalse",
+          "question": "Pattern recognition creates patterns in images.",
+          "correctAnswer": false,
+          "explanation": "Pattern recognition identifies and classifies patterns in images."
+        },
+        {
+          "id": 97,
+          "type": "truefalse",
+          "question": "Template matching finds occurrences of a template in an image.",
+          "correctAnswer": true,
+          "explanation": "Template matching locates specific patterns within images."
+        },
+        {
+          "id": 98,
+          "type": "truefalse",
+          "question": "Region analysis removes regions from an image.",
+          "correctAnswer": false,
+          "explanation": "Region analysis examines properties of image regions."
+        },
+        {
+          "id": 99,
+          "type": "truefalse",
+          "question": "Feature extraction removes features from an image.",
+          "correctAnswer": false,
+          "explanation": "Feature extraction identifies and extracts important features."
+        },
+        {
+          "id": 100,
+          "type": "truefalse",
+          "question": "Image enhancement worsens the quality of an image.",
+          "correctAnswer": false,
+          "explanation": "Image enhancement improves the quality and appearance of an image."
+        },
+        {
+          "id": 101,
+          "type": "truefalse",
+          "question": "Image acquisition means capturing images from sensors or cameras.",
+          "correctAnswer": true,
+          "explanation": "Image acquisition is the process of obtaining images from imaging devices."
+        },
+        {
+          "id": 102,
+          "type": "truefalse",
+          "question": "Image display means storing images in a file.",
+          "correctAnswer": false,
+          "explanation": "Image display means showing images on a screen or monitor."
+        },
+        {
+          "id": 103,
+          "type": "truefalse",
+          "question": "Image analysis creates images from scratch.",
+          "correctAnswer": false,
+          "explanation": "Image analysis extracts information and features from images."
+        },
+        {
+          "id": 104,
+          "type": "truefalse",
+          "question": "Image synthesis creates images from scratch or combines images.",
+          "correctAnswer": true,
+          "explanation": "Image synthesis generates new images artificially."
+        },
+        {
+          "id": 105,
+          "type": "truefalse",
+          "question": "Image decompression restores compressed images.",
+          "correctAnswer": true,
+          "explanation": "Decompression reconstructs images from compressed data."
+        },
+        {
+          "id": 106,
+          "type": "truefalse",
+          "question": "Image filtering applies filters to modify images.",
+          "correctAnswer": true,
+          "explanation": "Image filtering applies mathematical operations to images."
+        },
+        {
+          "id": 107,
+          "type": "truefalse",
+          "question": "Image transformation converts image representation.",
+          "correctAnswer": true,
+          "explanation": "Transformation changes the form or representation of images."
+        },
+        {
+          "id": 108,
+          "type": "truefalse",
+          "question": "Image registration aligns multiple images.",
+          "correctAnswer": true,
+          "explanation": "Registration aligns images for comparison or fusion."
+        },
+        {
+          "id": 109,
+          "type": "truefalse",
+          "question": "Image fusion separates images into components.",
+          "correctAnswer": false,
+          "explanation": "Image fusion combines multiple images into one."
+        },
+        {
+          "id": 110,
+          "type": "truefalse",
+          "question": "Image interpolation estimates pixel values.",
+          "correctAnswer": true,
+          "explanation": "Interpolation estimates values at unmeasured locations."
+        },
+        {
+          "id": 111,
+          "type": "truefalse",
+          "question": "Image decimation adds pixels to an image.",
+          "correctAnswer": false,
+          "explanation": "Decimation removes pixels from an image."
+        },
+        {
+          "id": 112,
+          "type": "truefalse",
+          "question": "Image thresholding converts images to binary.",
+          "correctAnswer": true,
+          "explanation": "Thresholding creates binary images with only 0 and 1 values."
+        },
+        {
+          "id": 113,
+          "type": "truefalse",
+          "question": "Image morphology removes shapes from images.",
+          "correctAnswer": false,
+          "explanation": "Morphology processes based on shape and structure."
+        },
+        {
+          "id": 114,
+          "type": "truefalse",
+          "question": "Image texture refers to smooth surfaces.",
+          "correctAnswer": false,
+          "explanation": "Texture is the pattern of variations in an image."
+        },
+        {
+          "id": 115,
+          "type": "truefalse",
+          "question": "Image gradient measures the rate of change.",
+          "correctAnswer": true,
+          "explanation": "Gradient represents the rate of change in pixel values."
+        },
+        {
+          "id": 116,
+          "type": "truefalse",
+          "question": "Image histogram shows the distribution of gray levels.",
+          "correctAnswer": true,
+          "explanation": "Histogram displays the frequency of each gray level."
+        },
+        {
+          "id": 117,
+          "type": "truefalse",
+          "question": "Image contrast is uniform brightness.",
+          "correctAnswer": false,
+          "explanation": "Contrast is the difference between light and dark areas."
+        },
+        {
+          "id": 118,
+          "type": "truefalse",
+          "question": "Image brightness is the average intensity level.",
+          "correctAnswer": true,
+          "explanation": "Brightness represents the overall intensity of an image."
+        },
+        {
+          "id": 119,
+          "type": "truefalse",
+          "question": "Photosites have voltage output proportional to light intensity.",
+          "correctAnswer": true,
+          "explanation": "Photosites convert light intensity to proportional voltage."
+        },
+        {
+          "id": 120,
+          "type": "truefalse",
+          "question": "A scanner uses a large array of photosites.",
+          "correctAnswer": false,
+          "explanation": "A scanner uses a single row of photosites that moves."
+        },
+        {
+          "id": 121,
+          "type": "truefalse",
+          "question": "A digital camera uses chemical film.",
+          "correctAnswer": false,
+          "explanation": "A digital camera uses photosites instead of film."
+        },
+        {
+          "id": 122,
+          "type": "truefalse",
+          "question": "Aliasing is a desirable effect in images.",
+          "correctAnswer": false,
+          "explanation": "Aliasing is an undesirable artifact from undersampling."
+        },
+        {
+          "id": 123,
+          "type": "truefalse",
+          "question": "Quantization is spatial discretization.",
+          "correctAnswer": false,
+          "explanation": "Quantization is amplitude discretization, sampling is spatial."
+        },
+        {
+          "id": 124,
+          "type": "truefalse",
+          "question": "Sampling is amplitude discretization.",
+          "correctAnswer": false,
+          "explanation": "Sampling is spatial discretization, quantization is amplitude."
+        },
+        {
+          "id": 125,
+          "type": "truefalse",
+          "question": "A continuous image has discrete pixels.",
+          "correctAnswer": false,
+          "explanation": "A continuous image has continuous values, not discrete pixels."
+        },
+        {
+          "id": 126,
+          "type": "truefalse",
+          "question": "f(x,y) represents the image function.",
+          "correctAnswer": true,
+          "explanation": "f(x,y) is the mathematical representation of an image."
+        },
+        {
+          "id": 127,
+          "type": "truefalse",
+          "question": "Pixel size affects spatial resolution.",
+          "correctAnswer": true,
+          "explanation": "Smaller pixels provide higher spatial resolution."
+        },
+        {
+          "id": 128,
+          "type": "truefalse",
+          "question": "Digital processing uses discrete values.",
+          "correctAnswer": true,
+          "explanation": "Digital processing operates on discrete, quantized values."
+        },
+        {
+          "id": 129,
+          "type": "truefalse",
+          "question": "The Nyquist criterion prevents aliasing.",
+          "correctAnswer": true,
+          "explanation": "Nyquist criterion ensures adequate sampling to prevent aliasing."
+        },
+        {
+          "id": 130,
+          "type": "truefalse",
+          "question": "Aerial images are used in agriculture and weather monitoring.",
+          "correctAnswer": true,
+          "explanation": "Aerial and satellite images have applications in agriculture and weather."
+        },
+        {
+          "id": 131,
+          "type": "truefalse",
+          "question": "Industrial inspection uses image processing.",
+          "correctAnswer": true,
+          "explanation": "Industrial applications use computer-based product inspection."
+        },
+        {
+          "id": 132,
+          "type": "truefalse",
+          "question": "Law enforcement uses image processing.",
+          "correctAnswer": true,
+          "explanation": "Law enforcement uses fingerprint processing and surveillance."
+        },
+        {
+          "id": 133,
+          "type": "truefalse",
+          "question": "Medical imaging uses image enhancement.",
+          "correctAnswer": true,
+          "explanation": "Medical field uses image enhancement for X-rays and biomedical images."
+        },
+        {
+          "id": 134,
+          "type": "truefalse",
+          "question": "Science uses electron microscope image enhancement.",
+          "correctAnswer": true,
+          "explanation": "Science uses image processing for microscope image enhancement."
+        },
+        {
+          "id": 135,
+          "type": "truefalse",
+          "question": "Image processing is only for entertainment.",
+          "correctAnswer": false,
+          "explanation": "Image processing has many practical applications."
+        },
+        {
+          "id": 136,
+          "type": "truefalse",
+          "question": "Humans can identify faces instantly.",
+          "correctAnswer": true,
+          "explanation": "Humans have evolved the ability to identify faces very quickly."
+        },
+        {
+          "id": 137,
+          "type": "truefalse",
+          "question": "Humans can differentiate colors.",
+          "correctAnswer": true,
+          "explanation": "Humans have precise color differentiation abilities."
+        },
+        {
+          "id": 138,
+          "type": "truefalse",
+          "question": "Humans process visual information slowly.",
+          "correctAnswer": false,
+          "explanation": "Humans process large amounts of visual information very quickly."
+        },
+        {
+          "id": 139,
+          "type": "truefalse",
+          "question": "Visible light is the only energy source for image capture.",
+          "correctAnswer": false,
+          "explanation": "Other sources like X-rays and infrared are also used."
+        },
+        {
+          "id": 140,
+          "type": "truefalse",
+          "question": "CCD cameras use photosites.",
+          "correctAnswer": true,
+          "explanation": "CCD cameras use arrays of photosites for image capture."
+        },
+        {
+          "id": 141,
+          "type": "truefalse",
+          "question": "Scanners capture images faster than cameras.",
+          "correctAnswer": false,
+          "explanation": "Cameras typically capture faster than scanners."
+        },
+        {
+          "id": 142,
+          "type": "truefalse",
+          "question": "Image processing can enhance medical images.",
+          "correctAnswer": true,
+          "explanation": "Medical image enhancement is a major application."
+        },
+        {
+          "id": 143,
+          "type": "truefalse",
+          "question": "Sampling is the only step in digitization.",
+          "correctAnswer": false,
+          "explanation": "Both sampling and quantization are needed for digitization."
+        },
+        {
+          "id": 144,
+          "type": "truefalse",
+          "question": "Discrete values are used in digital images.",
+          "correctAnswer": true,
+          "explanation": "Digital images use discrete pixel values."
+        },
+        {
+          "id": 145,
+          "type": "truefalse",
+          "question": "Image processing requires understanding of visual perception.",
+          "correctAnswer": true,
+          "explanation": "Understanding human vision helps design better image processing algorithms."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Image Representation and Display in MATLAB",
+      "description": "MATLAB image handling, color models, data types, and display techniques",
+      "totalQuestions": 280,
+      "questions": []
+    },
+    {
+      "id": 3,
+      "title": "Point Operations and Histograms",
+      "description": "Arithmetic operations, image complements, and histogram analysis",
+      "totalQuestions": 195,
+      "questions": []
+    },
+    {
+      "id": 4,
+      "title": "Spatial Filtering",
+      "description": "Neighborhood processing, linear filters, and smoothing techniques",
+      "totalQuestions": 240,
+      "questions": []
+    },
+    {
+      "id": 5,
+      "title": "Frequency Domain Analysis and Fourier Transform",
+      "description": "DFT, FFT, frequency domain filtering, and applications",
+      "totalQuestions": 165,
+      "questions": []
+    }
+  ]
+}
